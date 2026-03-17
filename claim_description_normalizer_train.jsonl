@@ -1,0 +1,117 @@
+{"prompt":"Water leaking from ceiling damaged sofa and TV","completion":"{\"Loss Type\":\"Water Damage\",\"Severity\":null,\"Affected Assets\":[\"Sofa\",\"Television\"],\"Incident Summary\":\"Water leakage from ceiling damaged sofa and television.\"}"}
+
+{"prompt":"Major fire in kitchen destroyed cabinets and chimney","completion":"{\"Loss Type\":\"Fire Damage\",\"Severity\":\"High\",\"Affected Assets\":[\"Kitchen Cabinets\",\"Chimney\"],\"Incident Summary\":\"Major kitchen fire destroyed cabinets and chimney.\"}"}
+
+{"prompt":"Bike stolen from parking area overnight","completion":"{\"Loss Type\":\"Theft\",\"Severity\":null,\"Affected Assets\":[\"Motorcycle\"],\"Incident Summary\":\"Motorcycle was stolen from parking area overnight.\"}"}
+
+{"prompt":"Minor dent on car bumper due to slow traffic collision","completion":"{\"Loss Type\":\"Vehicle Damage\",\"Severity\":\"Low\",\"Affected Assets\":[\"Car Bumper\"],\"Incident Summary\":\"Car bumper sustained a minor dent during a slow traffic collision.\"}"}
+
+{"prompt":"Heavy rain flooded basement damaging furniture","completion":"{\"Loss Type\":\"Flood Damage\",\"Severity\":\"High\",\"Affected Assets\":[\"Basement Furniture\"],\"Incident Summary\":\"Heavy rainfall caused basement flooding and damaged furniture.\"}"}
+
+{"prompt":"Electrical short circuit damaged AC unit","completion":"{\"Loss Type\":\"Electrical Damage\",\"Severity\":null,\"Affected Assets\":[\"Air Conditioner\"],\"Incident Summary\":\"Electrical short circuit damaged the air conditioner.\"}"}
+
+{"prompt":"Mobile phone slipped into water and stopped working","completion":"{\"Loss Type\":\"Water Damage\",\"Severity\":null,\"Affected Assets\":[\"Mobile Phone\"],\"Incident Summary\":\"Mobile phone fell into water and stopped functioning.\"}"}
+
+{"prompt":"Severe storm broke window panes and doors","completion":"{\"Loss Type\":\"Storm Damage\",\"Severity\":\"High\",\"Affected Assets\":[\"Window Panes\",\"Doors\"],\"Incident Summary\":\"Severe storm damaged window panes and doors.\"}"}
+
+{"prompt":"Burglars broke lock and stole jewelry","completion":"{\"Loss Type\":\"Theft\",\"Severity\":null,\"Affected Assets\":[\"Jewelry\"],\"Incident Summary\":\"Burglars broke the lock and stole jewelry.\"}"}
+
+{"prompt":"Small fire caused smoke damage to bedroom walls","completion":"{\"Loss Type\":\"Fire Damage\",\"Severity\":\"Low\",\"Affected Assets\":[\"Bedroom Walls\"],\"Incident Summary\":\"Small fire caused smoke damage to bedroom walls.\"}"}
+
+{"prompt":"Tree fell on roof during cyclone","completion":"{\"Loss Type\":\"Natural Calamity\",\"Severity\":null,\"Affected Assets\":[\"Roof\"],\"Incident Summary\":\"A tree fell on the roof during a cyclone.\"}"}
+
+{"prompt":"Car windshield cracked due to flying debris","completion":"{\"Loss Type\":\"Vehicle Damage\",\"Severity\":null,\"Affected Assets\":[\"Windshield\"],\"Incident Summary\":\"Flying debris caused cracks on the car windshield.\"}"}
+
+{"prompt":"Fire completely destroyed warehouse inventory","completion":"{\"Loss Type\":\"Fire Damage\",\"Severity\":\"High\",\"Affected Assets\":[\"Warehouse Inventory\"],\"Incident Summary\":\"Fire completely destroyed the warehouse inventory.\"}"}
+
+{"prompt":"Laptop damaged after coffee spill","completion":"{\"Loss Type\":\"Liquid Damage\",\"Severity\":null,\"Affected Assets\":[\"Laptop\"],\"Incident Summary\":\"Laptop was damaged after coffee spilled on it.\"}"}
+
+{"prompt":"Minor scratches on car door in parking lot","completion":"{\"Loss Type\":\"Vehicle Damage\",\"Severity\":\"Low\",\"Affected Assets\":[\"Car Door\"],\"Incident Summary\":\"Car door sustained minor scratches in parking lot.\"}"}
+
+{"prompt":"Flood water entered shop damaging stock","completion":"{\"Loss Type\":\"Flood Damage\",\"Severity\":null,\"Affected Assets\":[\"Shop Stock\"],\"Incident Summary\":\"Flood water entered the shop and damaged the stock.\"}"}
+
+{"prompt":"Electrical surge burned refrigerator circuit","completion":"{\"Loss Type\":\"Electrical Damage\",\"Severity\":null,\"Affected Assets\":[\"Refrigerator\"],\"Incident Summary\":\"Electrical surge damaged the refrigerator circuit.\"}"}
+
+{"prompt":"Gas leak caused explosion damaging kitchen","completion":"{\"Loss Type\":\"Explosion\",\"Severity\":\"High\",\"Affected Assets\":[\"Kitchen\"],\"Incident Summary\":\"Gas leak caused an explosion that damaged the kitchen.\"}"}
+
+{"prompt":"Gold chain missing from locker","completion":"{\"Loss Type\":\"Theft\",\"Severity\":null,\"Affected Assets\":[\"Gold Chain\"],\"Incident Summary\":\"Gold chain was found missing from locker.\"}"}
+
+{"prompt":"Heavy snowfall collapsed shed roof","completion":"{\"Loss Type\":\"Natural Calamity\",\"Severity\":\"High\",\"Affected Assets\":[\"Shed Roof\"],\"Incident Summary\":\"Heavy snowfall caused the shed roof to collapse.\"}"}
+
+{"prompt":"Phone screen cracked after fall","completion":"{\"Loss Type\":\"Accidental Damage\",\"Severity\":null,\"Affected Assets\":[\"Phone Screen\"],\"Incident Summary\":\"Phone screen cracked after accidental fall.\"}"}
+
+{"prompt":"Fire alarm malfunction caused smoke in office","completion":"{\"Loss Type\":\"Fire Damage\",\"Severity\":\"Low\",\"Affected Assets\":[\"Office Interior\"],\"Incident Summary\":\"Fire alarm malfunction caused smoke inside the office.\"}"}
+
+{"prompt":"Car submerged in water during flash flood","completion":"{\"Loss Type\":\"Flood Damage\",\"Severity\":\"High\",\"Affected Assets\":[\"Car\"],\"Incident Summary\":\"Car was submerged in water during flash flood.\"}"}
+
+{"prompt":"AC outdoor unit stolen from terrace","completion":"{\"Loss Type\":\"Theft\",\"Severity\":null,\"Affected Assets\":[\"AC Outdoor Unit\"],\"Incident Summary\":\"AC outdoor unit was stolen from the terrace.\"}"}
+
+{"prompt":"Lightning strike damaged power inverter","completion":"{\"Loss Type\":\"Electrical Damage\",\"Severity\":null,\"Affected Assets\":[\"Power Inverter\"],\"Incident Summary\":\"Lightning strike damaged the power inverter.\"}"}
+
+{"prompt":"Minor fire damaged electrical wiring","completion":"{\"Loss Type\":\"Fire Damage\",\"Severity\":\"Low\",\"Affected Assets\":[\"Electrical Wiring\"],\"Incident Summary\":\"Minor fire damaged electrical wiring.\"}"}
+
+{"prompt":"Storm caused water seepage in walls","completion":"{\"Loss Type\":\"Water Damage\",\"Severity\":null,\"Affected Assets\":[\"Walls\"],\"Incident Summary\":\"Storm caused water seepage in walls.\"}"}
+
+{"prompt":"Truck accident severely damaged front cabin","completion":"{\"Loss Type\":\"Vehicle Damage\",\"Severity\":\"High\",\"Affected Assets\":[\"Truck Cabin\"],\"Incident Summary\":\"Truck accident severely damaged the front cabin.\"}"}
+
+{"prompt":"Jewelry box stolen during house party","completion":"{\"Loss Type\":\"Theft\",\"Severity\":null,\"Affected Assets\":[\"Jewelry Box\"],\"Incident Summary\":\"Jewelry box was stolen during a house party.\"}"}
+
+{"prompt":"Fire extinguished quickly with limited damage to curtains","completion":"{\"Loss Type\":\"Fire Damage\",\"Severity\":\"Low\",\"Affected Assets\":[\"Curtains\"],\"Incident Summary\":\"Fire was extinguished quickly causing limited damage to curtains.\"}"}
+
+{"prompt":"Roof leakage damaged bedroom ceiling","completion":"{\"Loss Type\":\"Water Damage\",\"Severity\":null,\"Affected Assets\":[\"Bedroom Ceiling\"],\"Incident Summary\":\"Roof leakage damaged the bedroom ceiling.\"}"}
+
+{"prompt":"High impact collision totaled the vehicle","completion":"{\"Loss Type\":\"Vehicle Damage\",\"Severity\":\"High\",\"Affected Assets\":[\"Vehicle\"],\"Incident Summary\":\"High impact collision resulted in total vehicle damage.\"}"}
+
+{"prompt":"Short circuit caused sparks damaging switchboard","completion":"{\"Loss Type\":\"Electrical Damage\",\"Severity\":null,\"Affected Assets\":[\"Switchboard\"],\"Incident Summary\":\"Short circuit caused sparks and damaged the switchboard.\"}"}
+
+{"prompt":"Cyclone blew away warehouse roof sheets","completion":"{\"Loss Type\":\"Natural Calamity\",\"Severity\":\"High\",\"Affected Assets\":[\"Warehouse Roof Sheets\"],\"Incident Summary\":\"Cyclone blew away warehouse roof sheets.\"}"}
+
+{"prompt":"Water heater burst flooding bathroom","completion":"{\"Loss Type\":\"Water Damage\",\"Severity\":null,\"Affected Assets\":[\"Bathroom\"],\"Incident Summary\":\"Water heater burst and flooded the bathroom.\"}"}
+
+{"prompt":"Fire damaged office files and documents","completion":"{\"Loss Type\":\"Fire Damage\",\"Severity\":null,\"Affected Assets\":[\"Office Files\",\"Documents\"],\"Incident Summary\":\"Fire damaged office files and important documents.\"}"}
+
+{"prompt":"Scooter skidded causing scratches on side panel","completion":"{\"Loss Type\":\"Vehicle Damage\",\"Severity\":\"Low\",\"Affected Assets\":[\"Scooter Side Panel\"],\"Incident Summary\":\"Scooter skidded resulting in scratches on side panel.\"}"}
+
+{"prompt":"Strong winds shattered glass facade","completion":"{\"Loss Type\":\"Storm Damage\",\"Severity\":null,\"Affected Assets\":[\"Glass Facade\"],\"Incident Summary\":\"Strong winds shattered the glass facade.\"}"}
+
+{"prompt":"Unauthorized entry resulted in laptop theft","completion":"{\"Loss Type\":\"Theft\",\"Severity\":null,\"Affected Assets\":[\"Laptop\"],\"Incident Summary\":\"Unauthorized entry led to theft of a laptop.\"}"}
+
+{"prompt":"Fire outbreak damaged factory machinery","completion":"{\"Loss Type\":\"Fire Damage\",\"Severity\":\"High\",\"Affected Assets\":[\"Factory Machinery\"],\"Incident Summary\":\"Fire outbreak damaged factory machinery.\"}"}
+
+{"prompt":"Rainwater damaged important paper files","completion":"{\"Loss Type\":\"Water Damage\",\"Severity\":null,\"Affected Assets\":[\"Paper Files\"],\"Incident Summary\":\"Rainwater damaged important paper files.\"}"}
+
+{"prompt":"Bus accident caused moderate body damage","completion":"{\"Loss Type\":\"Vehicle Damage\",\"Severity\":null,\"Affected Assets\":[\"Bus Body\"],\"Incident Summary\":\"Bus accident caused damage to the vehicle body.\"}"}
+
+{"prompt":"Fire caused partial damage to warehouse ceiling","completion":"{\"Loss Type\":\"Fire Damage\",\"Severity\":\"Medium\",\"Affected Assets\":[\"Warehouse Ceiling\"],\"Incident Summary\":\"Fire caused partial damage to warehouse ceiling.\"}"}
+
+{"prompt":"Flood washed away stored raw materials","completion":"{\"Loss Type\":\"Flood Damage\",\"Severity\":\"High\",\"Affected Assets\":[\"Raw Materials\"],\"Incident Summary\":\"Flood washed away stored raw materials.\"}"}
+
+{"prompt":"TV damaged due to voltage fluctuation","completion":"{\"Loss Type\":\"Electrical Damage\",\"Severity\":null,\"Affected Assets\":[\"Television\"],\"Incident Summary\":\"Voltage fluctuation damaged the television.\"}"}
+
+{"prompt":"Minor kitchen fire damaged exhaust fan","completion":"{\"Loss Type\":\"Fire Damage\",\"Severity\":\"Low\",\"Affected Assets\":[\"Exhaust Fan\"],\"Incident Summary\":\"Minor kitchen fire damaged the exhaust fan.\"}"}
+
+{"prompt":"Bike hit divider causing severe damage","completion":"{\"Loss Type\":\"Vehicle Damage\",\"Severity\":\"High\",\"Affected Assets\":[\"Motorcycle\"],\"Incident Summary\":\"Bike hit divider causing severe damage.\"}"}
+
+{"prompt":"House flooded due to river overflow","completion":"{\"Loss Type\":\"Flood Damage\",\"Severity\":null,\"Affected Assets\":[\"House Interior\"],\"Incident Summary\":\"River overflow caused flooding inside the house.\"}"}
+
+{"prompt":"Office AC stolen during weekend","completion":"{\"Loss Type\":\"Theft\",\"Severity\":null,\"Affected Assets\":[\"Office AC\"],\"Incident Summary\":\"Office air conditioner was stolen during the weekend.\"}"}
+
+{"prompt":"Lightning caused fire damaging electrical panel","completion":"{\"Loss Type\":\"Fire Damage\",\"Severity\":\"High\",\"Affected Assets\":[\"Electrical Panel\"],\"Incident Summary\":\"Lightning strike caused fire and damaged electrical panel.\"}"}
+
+{"prompt":"Small leak damaged wooden cupboard","completion":"{\"Loss Type\":\"Water Damage\",\"Severity\":null,\"Affected Assets\":[\"Wooden Cupboard\"],\"Incident Summary\":\"Small water leak damaged wooden cupboard.\"}"}
+
+{"prompt":"Car overturned causing roof collapse","completion":"{\"Loss Type\":\"Vehicle Damage\",\"Severity\":\"High\",\"Affected Assets\":[\"Car Roof\"],\"Incident Summary\":\"Car overturned causing collapse of the roof.\"}"}
+
+{"prompt":"Fire damaged shop signage and entrance","completion":"{\"Loss Type\":\"Fire Damage\",\"Severity\":null,\"Affected Assets\":[\"Shop Signage\",\"Entrance\"],\"Incident Summary\":\"Fire damaged shop signage and entrance area.\"}"}
+
+{"prompt":"Storm uprooted electric pole damaging property","completion":"{\"Loss Type\":\"Storm Damage\",\"Severity\":\"High\",\"Affected Assets\":[\"Property\"],\"Incident Summary\":\"Storm uprooted electric pole causing property damage.\"}"}
+
+{"prompt":"Mobile phone stolen from handbag","completion":"{\"Loss Type\":\"Theft\",\"Severity\":null,\"Affected Assets\":[\"Mobile Phone\"],\"Incident Summary\":\"Mobile phone was stolen from a handbag.\"}"}
+
+{"prompt":"Fire caused smoke damage to conference room","completion":"{\"Loss Type\":\"Fire Damage\",\"Severity\":\"Low\",\"Affected Assets\":[\"Conference Room\"],\"Incident Summary\":\"Fire caused smoke damage in conference room.\"}"}
+
+{"prompt":"Pipe leakage damaged office carpet","completion":"{\"Loss Type\":\"Water Damage\",\"Severity\":null,\"Affected Assets\":[\"Office Carpet\"],\"Incident Summary\":\"Pipe leakage damaged the office carpet.\"}"}
+
+{"prompt":"Truck collision caused engine failure","completion":"{\"Loss Type\":\"Vehicle Damage\",\"Severity\":\"High\",\"Affected Assets\":[\"Truck Engine\"],\"Incident Summary\":\"Truck collision resulted in engine failure.\"}"}
+
+{"prompt":"Warehouse burglary resulted in stock loss","completion":"{\"Loss Type\":\"Theft\",\"Severity\":null,\"Affected Assets\":[\"Warehouse Stock\"],\"Incident Summary\":\"Warehouse burglary resulted in loss of stock.\"}"}

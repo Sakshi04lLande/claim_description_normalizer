@@ -1,0 +1,42 @@
+Which plan has the lowest annual premium?
+
+Which plan has the highest annual premium?
+
+How do premiums differ across the listed plans?
+
+Is there a significant premium difference between zero-deductible and deductible plans?
+
+Which plan offers higher coverage at a lower premium?
+
+
+Which plans have no deductible?
+
+Which plan has the highest deductible?
+
+How does the deductible vary across plans?
+
+Which plan would result in lower out-of-pocket cost at the time of claim?
+
+Is paying a higher premium worth avoiding a deductible?
+
+
+Which plan offers the highest sum insured?
+
+Which plan offers the lowest sum insured?
+
+How does sum insured change with premium increase?
+
+Which plan provides ₹20 Lakhs or more coverage?
+
+Which plan provides the best coverage-to-premium ratio?
+
+
+Which plans cover up to 4 family members?
+
+Which plans allow coverage for more than 4 family members?
+
+Which plan is best suited for a family of 4?
+
+Which plan is suitable for a family of 5?
+
+Are there any plans that cover fewer than 4 members?
